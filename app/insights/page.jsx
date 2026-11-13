@@ -13,14 +13,22 @@ import { CALENDLY_URL } from '../../lib/site';
 /* Blog posts data */
 const BLOG_POSTS = [
   {
+    id: 14,
+    slug: 'chatgpt-gifs-images-2-6',
+    title: 'GIFs mit ChatGPT erstellen: Was Images 2.6 kann',
+    badge: 'KI-Tools',
+    excerpt: 'ChatGPT macht mit Images 2.6 GIFs aus Text oder Foto. Wofür das im Job taugt und wo die Grenzen liegen.',
+    meta: '13 Nov 2026 • 8 min Lesezeit',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
+    featured: true,
+  },
+  {
     id: 13,
     slug: 'ki-ranglisten-gemini-4-carbon',
     title: 'KI-Ranglisten: Ist Google mit Gemini 4 Carbon vorn?',
     badge: 'KI-Modelle',
     excerpt: 'Gemini 4 Carbon führt zwei KI-Ranglisten an, beim Coding liegt Claude vorn. Was Benchmarks messen und was das für dich heißt.',
     meta: '09 Nov 2026 • 8 min Lesezeit',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
-    featured: true,
   },
   {
     id: 12,

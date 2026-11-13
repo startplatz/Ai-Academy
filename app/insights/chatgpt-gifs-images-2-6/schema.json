@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "GIFs mit ChatGPT erstellen: Was Images 2.6 kann",
+      "description": "ChatGPT macht mit Images 2.6 GIFs aus Text oder Foto. So nutzt du die Funktion im Job, und das sind Grenzen und Risiken.",
+      "datePublished": "2026-11-13",
+      "dateModified": "2026-11-13",
+      "inLanguage": "de-DE",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://startplatz-ai-academy.de/insights/chatgpt-gifs-images-2-6"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy (Redaktion)",
+        "url": "https://startplatz-ai-academy.de"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://startplatz-ai-academy.de/android-chrome-512x512.png"
+        }
+      },
+      "keywords": "ChatGPT GIF erstellen, GIFs mit KI erstellen, Images 2.6, ChatGPT Bildgenerierung, OpenAI, Referenzfotos ChatGPT, KI-Animation, Content Credentials, KI-Bilder erkennen, Pangram",
+      "isBasedOn": "https://startplatz-ai-academy.beehiiv.com/p/kw46-claude-fable-5-2-stoesst-gemini-wieder-vom-ki-thron"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist Images 2.6?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Images 2.6 ist das neue Bildmodell in ChatGPT, das OpenAI am 4. November vorgestellt hat. Die wichtigste Neuerung ist die Erstellung animierter GIFs aus Text oder einem eigenen Foto. Außerdem entstehen Bilder laut OpenAI rund 50 Prozent schneller, und Bearbeitungen sollen Gesichter und Produktdetails besser erhalten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ChatGPT GIFs erstellen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Mit Images 2.6 macht ChatGPT aus einer kurzen Beschreibung oder einem hochgeladenen Foto ein animiertes GIF, also eine kurze Bildschleife ohne Ton. Danach kannst du das Abspieltempo anpassen, einzelne Bilder der Animation bearbeiten und das Ergebnis teilen. Die Funktion wird allerdings schrittweise ausgerollt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist die GIF-Funktion in ChatGPT kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laut OpenAI kommt die Funktion weltweit in alle Tarife, auf Web, Desktop und Smartphone. Wie viele GIFs du in welchem Tarif erstellen kannst, hat OpenAI nicht veröffentlicht. Siehst du die Funktion noch nicht, liegt das am schrittweisen Rollout und nicht unbedingt an deinem Tarif."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ChatGPT bestehende GIFs bearbeiten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Hochgeladene animierte GIFs kann ChatGPT laut OpenAI nicht bearbeiten. Bearbeiten lassen sich nur GIFs, die ChatGPT selbst erzeugt hat, etwa durch ein anderes Tempo oder Änderungen an einzelnen Bildern der Animation. Wer ein bestehendes GIF ändern will, braucht dafür weiterhin ein anderes Werkzeug."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was sind Referenzfotos in ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Referenzfotos sind gespeicherte Fotos, denen du einen Namen gibst. Später rufst du sie per @-Erwähnung im Chat wieder auf, ohne sie neu hochzuladen. Das ist praktisch für wiederkehrende Motive wie ein Produkt oder eine Figur, die in mehreren Bildern oder GIFs gleich aussehen sollen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Darf ich Fotos von anderen Personen animieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technisch geht das, aber mit Fotos echter Personen lassen sich ebenso leicht erfundene Szenen animieren. Wie OpenAI Missbrauch bei GIFs verhindern will, ist bisher nicht erklärt. Nutze deshalb nur Fotos, an denen du die Rechte hast, und animiere andere Menschen nur mit ihrem Einverständnis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie erkenne ich, ob ein Bild mit KI erstellt wurde?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bilder aus ChatGPT tragen laut OpenAI Content Credentials und ein unsichtbares Wasserzeichen. Für Bilder anderer Herkunft gibt es Prüfwerkzeuge wie Pangram, das per Farbkarte zeigt, wo ein Bild KI-generiert ist, und Videos Bild für Bild analysiert. Kein Werkzeug ist fehlerfrei, Quelle und Kontext zählen weiterhin."
+          }
+        }
+      ]
+    }
+  ]
+}
