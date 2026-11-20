@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Claude Opus 5.5 prompten: Was du weglassen kannst",
+      "description": "Claude Opus 5.5 ist Standardmodell. Warum „think hard“ überflüssig ist, welche Effort-Stufe reicht und wie du Aufgaben besser formulierst.",
+      "datePublished": "2026-11-20",
+      "dateModified": "2026-11-20",
+      "inLanguage": "de-DE",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://startplatz-ai-academy.de/insights/claude-opus-5-5-prompting"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy (Redaktion)",
+        "url": "https://startplatz-ai-academy.de"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://startplatz-ai-academy.de/android-chrome-512x512.png"
+        }
+      },
+      "keywords": "Claude Opus 5.5, Claude prompten, think hard, Effort-Stufe, Prompting-Tipps, Anthropic, Claude Standardmodell, Denkmodelle, Prompt Engineering",
+      "isBasedOn": "https://startplatz-ai-academy.beehiiv.com/p/kw47-chatgpt-wallet-openai-startet-zweiten-shopping-anlauf"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist Claude Opus 5.5?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude Opus 5.5 ist ein KI-Modell von Anthropic, das auf den Tarifen Pro, Max, Ultra und Team als Standardmodell voreingestellt ist. Anthropic hat dazu einen Leitfaden mit Prompting-Tipps veröffentlicht. Die Kernbotschaft: Viele Gewohnheiten aus der Anfangszeit der Denkmodelle sind überflüssig, und eine klare Zielbeschreibung zählt mehr als Schritt-für-Schritt-Anweisungen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss ich bei Claude noch „think hard“ schreiben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Laut Anthropic denkt Opus 5.5 immer mit und passt die Denktiefe an die Aufgabe und die eingestellte Effort-Stufe an. Zusätze wie „think hard“ oder „think carefully“ kannst du streichen. In Anthropics Tests begannen Antworten ohne diese Zusätze schneller, ohne erkennbaren Qualitätsverlust."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist die Effort-Stufe bei Claude?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Effort-Stufe legt fest, wie viel Rechenaufwand das Modell in eine Antwort steckt. Bei Opus 5.5 ist „Medium“ voreingestellt. Du änderst sie im Modellmenü neben dem Sende-Button. Höhere Stufen kosten mehr und liefern nicht immer bessere Ergebnisse, deshalb empfiehlt Anthropic, mit Medium zu starten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wann lohnt sich die Stufe High?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Erst wenn Medium für eine Aufgabe nicht ausreicht. Anthropic berichtet, dass Opus 5.5 auf Medium in internen Tests mindestens das Niveau des Vorgängers Opus 5 auf High erreichte. Probiere also zuerst die Voreinstellung aus und wechsle nur bei einem konkreten Grund, etwa weil das Ergebnis wiederholt zu oberflächlich bleibt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie sieht ein guter Prompt für Opus 5.5 aus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beschreibe in der ersten Nachricht das Ziel, das gewünschte Ergebnis samt Ausgabeformat und wann das Modell nachfragen soll. Hänge Material wie Diagramme oder Dateien direkt an, statt es abzutippen. Brauchst du ein fertiges Dokument oder eine Tabelle, fordere es gleich an und nicht erst eine Gliederung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist Opus 5.5 teurer als Sonnet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Der Token-Preis ist höher, doch Anthropic argumentiert, dass ein leistungsfähigeres Modell eine Aufgabe mit weniger Arbeitsschritten erledigen kann und den Mehrpreis so teilweise ausgleicht. Wer Sonnet regelmäßig auf „Extra High“ oder „Max“ stellt, zahlt laut Anthropic am Ende ähnlich viel wie mit Opus 5.5."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie belastbar sind Anthropics Aussagen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die genannten Vergleiche stammen aus Anthropics eigenen Tests. Unabhängige Messungen aus dem Arbeitsalltag nennt der Newsletter bislang nicht. Sinnvoll ist deshalb ein eigener Vergleich: Gib dieselbe Aufgabe einmal mit alten Prompt-Zusätzen und einmal mit klarer Zielbeschreibung ein und prüfe, welches Ergebnis dir mehr hilft."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -13,14 +13,22 @@ import { CALENDLY_URL } from '../../lib/site';
 /* Blog posts data */
 const BLOG_POSTS = [
   {
+    id: 15,
+    slug: 'claude-opus-5-5-prompting',
+    title: 'Claude Opus 5.5 prompten: Was du weglassen kannst',
+    badge: 'KI in der Praxis',
+    excerpt: 'Claude Opus 5.5 ist Standardmodell. Was du an Prompts streichen kannst und welche Effort-Stufe reicht.',
+    meta: '20 Nov 2026 • 8 min Lesezeit',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
+    featured: true,
+  },
+  {
     id: 14,
     slug: 'chatgpt-gifs-images-2-6',
     title: 'GIFs mit ChatGPT erstellen: Was Images 2.6 kann',
     badge: 'KI-Tools',
     excerpt: 'ChatGPT macht mit Images 2.6 GIFs aus Text oder Foto. Wofür das im Job taugt und wo die Grenzen liegen.',
     meta: '13 Nov 2026 • 8 min Lesezeit',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
-    featured: true,
   },
   {
     id: 13,
