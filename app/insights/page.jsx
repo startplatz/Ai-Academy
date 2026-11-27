@@ -13,14 +13,22 @@ import { CALENDLY_URL } from '../../lib/site';
 /* Blog posts data */
 const BLOG_POSTS = [
   {
+    id: 16,
+    slug: 'copilot-autopilot-microsoft',
+    title: 'Copilot Autopilot: Was der KI-Agent von Microsoft kann',
+    badge: 'KI in der Praxis',
+    excerpt: 'Microsoft gibt Copilot mit Autopilot einen KI-Agenten für Routineaufgaben. Was er kann und wie die Kontrolle läuft.',
+    meta: '27 Nov 2026 • 7 min Lesezeit',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
+    featured: true,
+  },
+  {
     id: 15,
     slug: 'claude-opus-5-5-prompting',
     title: 'Claude Opus 5.5 prompten: Was du weglassen kannst',
     badge: 'KI in der Praxis',
     excerpt: 'Claude Opus 5.5 ist Standardmodell. Was du an Prompts streichen kannst und welche Effort-Stufe reicht.',
     meta: '20 Nov 2026 • 8 min Lesezeit',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
-    featured: true,
   },
   {
     id: 14,

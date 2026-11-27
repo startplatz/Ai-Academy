@@ -15,9 +15,9 @@ import PlanetSection from './PlanetSection';
 
 const MAIN_STORY = {
   badge: 'KI in der Praxis',
-  title: 'Claude Opus 5.5 prompten: Was du weglassen kannst',
-  href: '/insights/claude-opus-5-5-prompting',
-  meta: '20 Nov 2026 · 8 min Lesezeit',
+  title: 'Copilot Autopilot: Was der KI-Agent von Microsoft kann',
+  href: '/insights/copilot-autopilot-microsoft',
+  meta: '27 Nov 2026 · 7 min Lesezeit',
   image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
 };
 

@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Copilot Autopilot: Was der KI-Agent von Microsoft kann",
+      "description": "Microsoft Copilot bekommt mit Autopilot einen KI-Agenten für Routineaufgaben. Was er kann, wie Firmen ihn kontrollieren und was Office in Copilot bringt.",
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-11-27",
+      "inLanguage": "de-DE",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://startplatz-ai-academy.de/insights/copilot-autopilot-microsoft"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy (Redaktion)",
+        "url": "https://startplatz-ai-academy.de"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://startplatz-ai-academy.de/android-chrome-512x512.png"
+        }
+      },
+      "keywords": "Copilot Autopilot, Microsoft Copilot, KI-Agent, Office in Copilot, Microsoft 365, Copilot Cowork, Microsoft Ignite, Frontier-Programm, KI-Agenten im Unternehmen",
+      "isBasedOn": "https://startplatz-ai-academy.beehiiv.com/p/kw48-anthropic-schafft-den-groessten-boersengang-der-geschichte"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist Copilot Autopilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Copilot Autopilot ist ein KI-Agent von Microsoft, der dauerhaft in Microsoft 365 läuft und wiederkehrende Aufgaben eigenständig übernimmt. Er kann zum Beispiel Teams-Kanäle beobachten, bei E-Mails nachfassen oder eine Lieferantenprüfung organisieren. Anders als der bisherige Copilot wartet er nicht auf einen neuen Prompt, sondern arbeitet Aufgaben über längere Zeit selbst ab."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wann ist Autopilot verfügbar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Microsoft hat Autopilot auf der Ignite am 17. November vorgestellt. Die Einführung beginnt zunächst nur für Kund:innen im Vorabprogramm Frontier. Einen Termin für die allgemeine Verfügbarkeit hat Microsoft noch nicht genannt. Ob dein Unternehmen teilnimmt, erfährst du bei deiner IT-Abteilung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was kostet Copilot Autopilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Einen Preis gibt es noch nicht. Laut Berichten soll Autopilot nach Verbrauch abgerechnet werden. Office in Copilot ist dagegen bereits im Copilot-Abo enthalten. Wie teuer der Agent im Alltag wird, lässt sich erst sagen, wenn Microsoft die Preise veröffentlicht."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie sicher ist ein KI-Agent wie Autopilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Microsoft setzt auf mehrere Kontrollen: Jeder Autopilot hat eine eigene digitale Identität und eine verantwortliche Person, seine Aktionen werden protokolliert und vor wichtigen Schritten fragt er nach. Die IT kann seinen Zugriff eingrenzen und ihn jederzeit stoppen. Wie gut das im Alltag funktioniert, muss sich nach dem Start erst zeigen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist Office in Copilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mit Office in Copilot laufen Word, Excel und PowerPoint direkt in der Copilot-App. Lässt du etwa Notizen in ein Briefing verwandeln, öffnet sich das Word-Dokument neben dem Chat. Die Dateien übernehmen die Berechtigungen und Compliance-Regeln von Microsoft 365. Office in Copilot ist allgemein verfügbar und im Copilot-Abo enthalten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich in Copilot auch Claude nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, sofern dein Unternehmen das erlaubt. Nutzer:innen können Modelle von OpenAI oder Anthropic auswählen oder Copilot die Wahl überlassen. Welche Modelle verfügbar sind, legt die Organisation über ihre Richtlinien fest. Die automatische Auswahl soll Qualität, Tempo und Kosten gegeneinander abwägen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen Cowork und Autopilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cowork ist Copilots Modus für mehrstufige Aufgaben, den du über die Startseite Home startest. Du stößt die Aufgabe an und Copilot arbeitet sie in mehreren Schritten ab. Autopilot geht weiter: Er ist dauerhaft aktiv, beobachtet zum Beispiel Kanäle und übernimmt wiederkehrende Aufgaben, ohne dass du jedes Mal einen neuen Auftrag gibst."
+          }
+        }
+      ]
+    }
+  ]
+}
