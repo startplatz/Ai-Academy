@@ -14,10 +14,10 @@ import PlanetSection from './PlanetSection';
    ───────────────────────────────────────────── */
 
 const MAIN_STORY = {
-  badge: 'KI in der Praxis',
-  title: 'Copilot Autopilot: Was der KI-Agent von Microsoft kann',
-  href: '/insights/copilot-autopilot-microsoft',
-  meta: '27 Nov 2026 · 7 min Lesezeit',
+  badge: 'KI-Tools',
+  title: 'Claude-Artefakte als App: So funktioniert Install as app',
+  href: '/insights/claude-artefakte-als-app',
+  meta: '04 Dez 2026 · 7 min Lesezeit',
   image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
 };
 

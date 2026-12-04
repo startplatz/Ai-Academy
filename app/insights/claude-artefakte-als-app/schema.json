@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Claude-Artefakte als App: So funktioniert Install as app",
+      "description": "Mit Install as app machst du Claude-Artefakte zu Desktop-Apps für Mac und Windows. So geht die Installation und das gilt bei Berechtigungen.",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "de-DE",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://startplatz-ai-academy.de/insights/claude-artefakte-als-app"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy (Redaktion)",
+        "url": "https://startplatz-ai-academy.de"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://startplatz-ai-academy.de/android-chrome-512x512.png"
+        }
+      },
+      "keywords": "Claude Install as app, Claude Artefakte, Claude Desktop-App, Claude App installieren, Artefakte als App, Anthropic, KI-Tools, Berechtigungen, Claude für Mac und Windows",
+      "isBasedOn": "https://startplatz-ai-academy.beehiiv.com/p/kw49-claude-macht-mit-einem-klick-aus-ideen-eigene-desktop-apps"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist Install as app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install as app ist eine Funktion von Claude, mit der du ein Artefakt als eigene Desktop-App auf Mac oder Windows installierst. Die App bekommt ein eigenes Icon und Fenster, kann Claude und verbundene Dienste nutzen und aktualisiert sich automatisch, wenn du das Artefakt im Chat änderst. Anthropic hat die Funktion am 24. November 2026 gestartet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich Programmierkenntnisse für eine Claude-App?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Du beschreibst Claude im Chat, was das Werkzeug können soll, testest es als Artefakt und installierst es dann über das Teilen-Menü. Technische Vorarbeit, Packaging oder ein eigener API-Schlüssel sind nicht nötig. Hilfreich ist aber, wenn du genau formulieren kannst, was die App tun soll und welche Daten sie braucht."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist Install as app kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die Funktion ist als Beta in allen Tarifen verfügbar, auch im Gratis-Tarif. Allerdings zählen Anfragen, die eine App an Claude stellt, auf die Nutzungslimits deines Tarifs. Eine App, die häufig mit Claude arbeitet, kann dein Kontingent also spürbar belasten. Das solltest du bei rechenintensiven Werkzeugen im Blick behalten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Laufen die Apps auch offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Zum Öffnen einer installierten App brauchst du eine Internetverbindung und musst bei Claude angemeldet sein. Die Apps sind also keine eigenständigen Programme, die unabhängig von Claude funktionieren. Sie bleiben an dein Konto und an das Artefakt im Chat gebunden, aus dem sie entstanden sind."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie sicher sind installierte Claude-Apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das hängt von der Berechtigungsstufe ab. In der Standardstufe darf eine App nur, was sie auch im Browser dürfte. Mit vollem Computerzugriff kann sie Programme starten und Dateien löschen. Anthropic prüft die Apps vorab nicht, fragt die Berechtigungen aber nach jedem Update neu ab. Vollen Zugriff solltest du nur eigenen, geprüften Werkzeugen geben."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich Install as app im Unternehmen nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, aber mit Unterschieden je Tarif. Im Team-Tarif ist die Funktion standardmäßig an, voller Computerzugriff aber aus. Im Enterprise-Tarif ist sie zunächst ausgeschaltet, bis die Kontoverantwortlichen sie freigeben. Admins können App-Berechtigungen und vollen Zugriff für die ganze Organisation steuern. Frag im Zweifel deine IT, was bei euch gilt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Artefakte lassen sich nicht installieren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nicht jedes Artefakt eignet sich als App. Laut Anthropic gehören Claude Docs, Slides und Sheets zu den Artefakten, die sich nicht installieren lassen. Gut geeignet sind dagegen kleine interaktive Werkzeuge wie Timer, Dashboards, Rechner oder Dateisortierer, die du im Chat gebaut und getestet hast."
+          }
+        }
+      ]
+    }
+  ]
+}

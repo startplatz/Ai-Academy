@@ -13,14 +13,22 @@ import { CALENDLY_URL } from '../../lib/site';
 /* Blog posts data */
 const BLOG_POSTS = [
   {
+    id: 17,
+    slug: 'claude-artefakte-als-app',
+    title: 'Claude-Artefakte als App: So funktioniert Install as app',
+    badge: 'KI-Tools',
+    excerpt: 'Claude macht Artefakte per Klick zu Desktop-Apps. So läuft die Installation und darauf achtest du bei Berechtigungen.',
+    meta: '04 Dez 2026 • 7 min Lesezeit',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
+    featured: true,
+  },
+  {
     id: 16,
     slug: 'copilot-autopilot-microsoft',
     title: 'Copilot Autopilot: Was der KI-Agent von Microsoft kann',
     badge: 'KI in der Praxis',
     excerpt: 'Microsoft gibt Copilot mit Autopilot einen KI-Agenten für Routineaufgaben. Was er kann und wie die Kontrolle läuft.',
     meta: '27 Nov 2026 • 7 min Lesezeit',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
-    featured: true,
   },
   {
     id: 15,
