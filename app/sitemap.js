@@ -11,7 +11,7 @@ export const revalidate = 3600;
   wieder regelmäßig gepflegt wird.
 */
 const routes = [
-  { path: '/', priority: 1.0, changeFrequency: 'weekly', updated: '2026-12-04' },
+  { path: '/', priority: 1.0, changeFrequency: 'weekly', updated: '2026-12-11' },
   { path: '/ki-manager-vollzeit', priority: 0.9, changeFrequency: 'weekly', updated: '2026-11-09' },
   { path: '/ki-manager-teilzeit', priority: 0.9, changeFrequency: 'weekly', updated: '2026-11-09' },
   { path: '/ai-automation-engineer', priority: 0.9, changeFrequency: 'weekly', updated: '2026-11-09' },
@@ -21,13 +21,14 @@ const routes = [
   { path: '/ueber-uns', priority: 0.6, changeFrequency: 'monthly', updated: '2026-04-29' },
   { path: '/leitbild', priority: 0.5, changeFrequency: 'yearly', updated: '2026-08-10' },
   { path: '/karriere', priority: 0.6, changeFrequency: 'weekly', updated: '2026-09-08' },
-  { path: '/insights', priority: 0.8, changeFrequency: 'weekly', updated: '2026-12-04' },
+  { path: '/insights', priority: 0.8, changeFrequency: 'weekly', updated: '2026-12-11' },
   { path: '/bewerben-mit-ki', priority: 0.8, changeFrequency: 'monthly', updated: '2026-06-06' },
   { path: '/ki-im-kino', priority: 0.8, changeFrequency: 'monthly', updated: '2026-08-19' },
   { path: '/wissens-test', priority: 0.7, changeFrequency: 'monthly', updated: '2026-05-05' },
   { path: '/prompt-challenge', priority: 0.8, changeFrequency: 'monthly', updated: '2026-08-12' },
   { path: '/presse', priority: 0.5, changeFrequency: 'monthly', updated: '2026-04-25' },
   // Insight articles
+  { path: '/insights/nano-banana-3-bildbearbeitung', priority: 0.7, changeFrequency: 'monthly', updated: '2026-12-11' },
   { path: '/insights/claude-artefakte-als-app', priority: 0.7, changeFrequency: 'monthly', updated: '2026-12-04' },
   { path: '/insights/copilot-autopilot-microsoft', priority: 0.7, changeFrequency: 'monthly', updated: '2026-11-27' },
   { path: '/insights/claude-opus-5-5-prompting', priority: 0.7, changeFrequency: 'monthly', updated: '2026-11-20' },

@@ -15,9 +15,9 @@ import PlanetSection from './PlanetSection';
 
 const MAIN_STORY = {
   badge: 'KI-Tools',
-  title: 'Claude-Artefakte als App: So funktioniert Install as app',
-  href: '/insights/claude-artefakte-als-app',
-  meta: '04 Dez 2026 · 7 min Lesezeit',
+  title: 'Nano Banana 3: So bearbeitest du Bilder in Ebenen',
+  href: '/insights/nano-banana-3-bildbearbeitung',
+  meta: '11 Dez 2026 · 8 min Lesezeit',
   image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
 };
 

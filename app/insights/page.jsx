@@ -13,14 +13,22 @@ import { CALENDLY_URL } from '../../lib/site';
 /* Blog posts data */
 const BLOG_POSTS = [
   {
+    id: 18,
+    slug: 'nano-banana-3-bildbearbeitung',
+    title: 'Nano Banana 3: So bearbeitest du Bilder in Ebenen',
+    badge: 'KI-Tools',
+    excerpt: 'Google bearbeitet Bilder mit Nano Banana 3 gezielt und zerlegt Motive in Ebenen. Was das Modell kann und wo es hakt.',
+    meta: '11 Dez 2026 • 8 min Lesezeit',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
+    featured: true,
+  },
+  {
     id: 17,
     slug: 'claude-artefakte-als-app',
     title: 'Claude-Artefakte als App: So funktioniert Install as app',
     badge: 'KI-Tools',
     excerpt: 'Claude macht Artefakte per Klick zu Desktop-Apps. So läuft die Installation und darauf achtest du bei Berechtigungen.',
     meta: '04 Dez 2026 • 7 min Lesezeit',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
-    featured: true,
   },
   {
     id: 16,

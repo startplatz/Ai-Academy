@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Nano Banana 3: So bearbeitest du Bilder in Ebenen",
+      "description": "Nano Banana 3 von Google bearbeitet Bilder gezielt und zerlegt Motive in Ebenen. Was das Modell kann, wo du es nutzt und wo die Grenzen liegen.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "inLanguage": "de-DE",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://startplatz-ai-academy.de/insights/nano-banana-3-bildbearbeitung"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy (Redaktion)",
+        "url": "https://startplatz-ai-academy.de"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://startplatz-ai-academy.de/android-chrome-512x512.png"
+        }
+      },
+      "keywords": "Nano Banana 3, Google Bildmodell, KI-Bildbearbeitung, Bild in Ebenen zerlegen, Gemini Bildbearbeitung, Gemini-App, SynthID, KI-Tools, Produktbilder mit KI",
+      "isBasedOn": "https://startplatz-ai-academy.beehiiv.com/p/kw50-erst-bilder-jetzt-sprache-black-forest-labs-zeigt-erstes-sprachmodell"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist Nano Banana 3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nano Banana 3 ist ein Bildmodell von Google, das Google am 8. Dezember 2026 vorgestellt hat. Anders als viele Bildgeneratoren konzentriert es sich auf das Bearbeiten: Du wählst einzelne Objekte aus und veränderst sie, während der Rest des Bildes gleich bleibt. Außerdem kann es fertige Motive in mehrere Ebenen zerlegen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Ebenen erstellt Nano Banana 3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Das Modell zerlegt fertige Motive in drei bis sechs Ebenen. Dabei ergänzt es Bereiche, die vorher verdeckt waren, etwa den Hintergrund hinter einer Person. So kannst du einzelne Elemente verschieben oder austauschen, ohne dass Lücken im Bild entstehen. Die Ebenen musst du nicht selbst anlegen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wo kann ich Nano Banana 3 nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laut Google ist das Modell weltweit in der Gemini-App, in der Google-Suche und in Gemini Notebook verfügbar. In der Suche gilt das nur dort, wo der KI-Modus angeboten wird. Adobe und Figma binden das Modell zudem in ihre eigenen Werkzeuge ein, sodass du es auch dort nutzen kannst."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauche ich für Nano Banana 3 ein Abo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Für Docs, Slides und Drive ja: Dort brauchst du ein Abo wie Google AI Pro oder Ultra, und die Funktion ist zunächst nur auf Englisch verfügbar. In der Gemini-App, der Google-Suche und Gemini Notebook ist das Modell laut Google weltweit nutzbar. Prüfe deshalb vorher, welcher Tarif bei dir oder in deinem Unternehmen aktiv ist."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann Nano Banana 3 Text in Bildern übersetzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Texte im Bild lassen sich in eine bestimmte Schrift setzen oder übersetzen. Das hilft, wenn du eine Grafik für eine andere Sprache anpassen willst. Laut Model Card kann kleine Schrift in niedriger Auflösung allerdings unscharf werden. Übersetzte Texte solltest du deshalb immer gegenlesen, bevor du die Grafik veröffentlichst."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich mit Nano Banana 3 Vektorgrafiken erstellen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, aber nicht direkt in der Gemini-App. Vektorgrafiken gibt es über Google Flow und die Entwickler-Schnittstelle. In der App selbst kannst du dafür Bilder mit transparentem Hintergrund erzeugen, die sich zum Beispiel für Sticker und Icons eignen. Für skalierbare Grafiken führt der Weg über Flow oder die Schnittstelle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Woran erkennt man Bilder von Nano Banana 3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jedes Bild trägt ein unsichtbares SynthID-Wasserzeichen und Content Credentials, also einen digitalen Herkunftsnachweis. Mit bloßem Auge siehst du die Kennzeichnung nicht, sie lässt sich aber technisch auslesen. So bleibt nachvollziehbar, dass ein Bild mit KI erstellt oder bearbeitet wurde, auch wenn es weitergegeben wird."
+          }
+        }
+      ]
+    }
+  ]
+}
