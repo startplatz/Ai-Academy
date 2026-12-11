@@ -93,6 +93,7 @@ export const metadata = {
   other: {
     'theme-color': '#7C3AED',
     'color-scheme': 'light',
+    'business-profile-verification': 'BiqCIa4zU8g6x4QgDDpuAyY4V344hgMWCcWT4Ea1qkM',
   },
 };
 
