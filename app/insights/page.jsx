@@ -13,14 +13,22 @@ import { CALENDLY_URL } from '../../lib/site';
 /* Blog posts data */
 const BLOG_POSTS = [
   {
+    id: 19,
+    slug: 'gpt-6-3-astra-chatgpt-agent',
+    title: 'GPT-6.3 Astra: So baut OpenAI ChatGPT zum Agenten um',
+    badge: 'KI-Tools',
+    excerpt: 'OpenAI bringt GPT-6.3 Astra, Skydive und ein ChatGPT ohne Work. Was sich ändert und was in Deutschland ankommt.',
+    meta: '18 Dez 2026 • 8 min Lesezeit',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
+    featured: true,
+  },
+  {
     id: 18,
     slug: 'nano-banana-3-bildbearbeitung',
     title: 'Nano Banana 3: So bearbeitest du Bilder in Ebenen',
     badge: 'KI-Tools',
     excerpt: 'Google bearbeitet Bilder mit Nano Banana 3 gezielt und zerlegt Motive in Ebenen. Was das Modell kann und wo es hakt.',
     meta: '11 Dez 2026 • 8 min Lesezeit',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
-    featured: true,
   },
   {
     id: 17,

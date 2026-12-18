@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "GPT-6.3 Astra: So baut OpenAI ChatGPT zum Agenten um",
+      "description": "GPT-6.3 Astra, Skydive und ChatGPT ohne Work: Was OpenAI ändert, was davon in Deutschland ankommt und worauf du jetzt achten solltest.",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "inLanguage": "de-DE",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://startplatz-ai-academy.de/insights/gpt-6-3-astra-chatgpt-agent"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy (Redaktion)",
+        "url": "https://startplatz-ai-academy.de"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "STARTPLATZ AI Academy",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://startplatz-ai-academy.de/android-chrome-512x512.png"
+        }
+      },
+      "keywords": "GPT-6.3 Astra, OpenAI, ChatGPT, Skydive, ChatGPT Work, Codex, persistenter Modus, KI-Agent, Nutzungskontingent, KI-Tools",
+      "isBasedOn": "https://startplatz-ai-academy.beehiiv.com/p/kw51-gpt-6-3-astra-skydive-und-kein-work-mehr-openai-baut-chatgpt-um"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist GPT-6.3 Astra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GPT-6.3 Astra ist das neue Spitzenmodell von OpenAI, das am 11. Dezember 2026 erschienen ist. Es versteht Audio und Video direkt und kann in einem persistenten Modus stundenlang an einer einzigen Aufgabe arbeiten. In ChatGPT dürfen Nutzer:innen der Tarife Plus, Pro und Business das Modell dreimal so viel nutzen wie bisher."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie lange kann GPT-6.3 Astra an einer Aufgabe arbeiten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laut OpenAI arbeitet das Modell im persistenten Modus stundenlang, mitunter über einen Tag an einer einzigen Aufgabe. In OpenAI-Tests lief Astra bis zu 24 Stunden. Den persistenten Modus gibt es im Programmierwerkzeug Codex und per Schnittstelle. Im normalen Chat arbeitest du weiterhin mit kurzen Antworten auf deine Fragen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist Skydive in ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skydive ist ein Modus der ChatGPT-App für den Mac, den OpenAI am 14. Dezember 2026 gestartet hat. Er sieht den Bildschirm live und bedient den Computer auf Zuruf oder per Texteingabe. Laut OpenAI arbeitet Skydive 17-mal, im schnellsten Modus bis zu 26-mal so schnell wie bisher. Es handelt sich um Angaben des Herstellers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich Skydive in Deutschland nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Im Pro-Tarif vorerst nicht. Skydive steht zunächst Pro-Kund:innen außerhalb des Europäischen Wirtschaftsraums, Großbritanniens und der Schweiz zur Verfügung. Business Premium bekommt den Modus dagegen weltweit, also auch in Deutschland. Wer Skydive testen will, sollte deshalb zuerst prüfen, welchen ChatGPT-Tarif das eigene Unternehmen nutzt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es ChatGPT Work noch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Als eigener Bereich nicht mehr. OpenAI hat am 14. Dezember 2026 begonnen, die getrennten Bereiche Chat und Work zusammenzulegen. Statt zwei Reitern gibt es eine gemeinsame Oberfläche. ChatGPT Work war erst im Juli gestartet. Du musst also nicht mehr vorab entscheiden, ob du chatten oder eine Aufgabe abgeben willst."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bedeutet das gemeinsame Kontingent von ChatGPT und Codex?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ChatGPT und Codex teilen sich jetzt ein Nutzungskontingent. Auch höhere Denkstufen, bei denen das Modell länger nachdenkt, sowie Sprache und Bilder zehren am selben Kontingent wie Codex. Wie groß es ist, nennt OpenAI nicht. Wer viel programmiert oder oft lange Denkstufen nutzt, sollte deshalb den eigenen Verbrauch beobachten."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wird GPT-6.3 Astra über die API teurer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Die API-Preise für Entwickler:innen bleiben laut OpenAI gleich. Neu ist für Entwickler:innen vor allem der persistente Modus, den es per Schnittstelle gibt. In ChatGPT steigt dagegen die erlaubte Astra-Nutzung in den Tarifen Plus, Pro und Business auf das Dreifache. Für Teams mit eigenen Anwendungen ändert sich beim Preis also nichts."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -15,9 +15,9 @@ import PlanetSection from './PlanetSection';
 
 const MAIN_STORY = {
   badge: 'KI-Tools',
-  title: 'Nano Banana 3: So bearbeitest du Bilder in Ebenen',
-  href: '/insights/nano-banana-3-bildbearbeitung',
-  meta: '11 Dez 2026 · 8 min Lesezeit',
+  title: 'GPT-6.3 Astra: So baut OpenAI ChatGPT zum Agenten um',
+  href: '/insights/gpt-6-3-astra-chatgpt-agent',
+  meta: '18 Dez 2026 · 8 min Lesezeit',
   image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80&auto=format',
 };
 
